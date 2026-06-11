@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Теория Вероятностей и Математическая Статистика</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- KaTeX for Math Rendering -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1>Теория Вероятностей и Мат. Статистика</h1>
+            <p>Экзаменационные билеты и подробные решения</p>
+        </header>
+
+        <main id="main-content">
+            <!-- View: List of Tickets -->
+            <section id="view-tickets" class="view active">
+                <div class="tickets-grid" id="tickets-container">
+                    <!-- Tickets will be injected here via JS -->
+                </div>
+            </section>
+
+            <!-- View: Single Ticket -->
+            <section id="view-single-ticket" class="view">
+                <button class="back-btn" id="btn-back">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                    Назад к билетам
+                </button>
+                <div class="ticket-content-card" id="ticket-content">
+                    <!-- Ticket questions and answers will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data/tickets.js"></script>
+    <script src="data/tickets_1_2_3.js"></script>
+    <script src="data/tickets_4_5_6.js"></script>
+    <script src="data/tickets_7_8.js"></script>
+    <script src="data/tickets_9_10.js"></script>
+    <script src="data/tickets_13_14_15.js"></script>
+    <script src="data/tickets_16_17_18.js"></script>
+    <script src="data/tickets_19_20_21.js"></script>
+    <script src="data/tickets_22_23_24.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
